@@ -1,0 +1,7 @@
+# Python 3.11+ standard library only: no pip packages are required.
+#
+# System tools (not pip-installable):
+#   - Claude Code CLI (`claude`), logged in with `claude auth login`; it is the model runtime (claude -p).
+#     Tested with Claude Code 2.1.322 and model alias `sonnet` (claude-sonnet-5-5).
+#   - ffmpeg / ffprobe (video contact sheets for creative analysis), e.g. `brew install ffmpeg`.
+#     Tested with ffmpeg 8.
