@@ -4,6 +4,8 @@ An AI agent that decides where a marketing agency should spend its clients' rema
 
 I built it for the December 2026 edition of [HackerRank Orchestrate](https://github.com/interviewstreet/hackerrank-orchestrate-december26), a 24-hour solo hackathon, and finished #731 of 4,459.
 
+I also wrote an article about the project: [Top 17% in a HackerRank hackathon](https://medium.com/@mykolarudenkodev/top-17-in-a-hackerrank-hackathon-e874c0039a71). It walks through one request from start to end and covers what went wrong, where I lost points and what I would do differently.
+
 ## The task
 
 Each of the 500 requests gives a client's question, a budget, a goal (for example the lowest cost per order) and a secondary metric that must stay within a limit (for example the return rate). The agent has to pick the ads and markets to fund and the amounts, using only evidence that was available on the request's date. The evidence is spread over SQLite reports, campaign briefs, images and videos, and it contains traps: late reports, expired limits, pending audits and creatives that don't meet the booking terms.
